@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reporte Folios CRM Servicios | Corte Sem 23</title>
+    <title>Reporte Folios CRM Servicios | Corte Sem 24</title>
     <!-- Incluyendo Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Incluyendo html2canvas para la descarga de la imagen -->
@@ -49,12 +49,12 @@
                     <div>
                         <div class="flex items-center gap-3">
                             <h1 class="text-3xl font-extrabold text-slate-800 tracking-tight">Reporte Folios CRM Servicios</h1>
-                            <span class="bg-indigo-100 text-indigo-800 text-sm font-bold px-3 py-1 rounded-md tracking-wider">SEM 23</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-bold px-3 py-1 rounded-md tracking-wider">SEM 24</span>
                         </div>
                     </div>
                     <div class="mt-4 sm:mt-0 text-left sm:text-right">
                         <p class="text-[11px] text-slate-400 uppercase tracking-widest font-semibold mb-0.5">Fecha de Corte</p>
-                        <p class="text-lg text-slate-700 font-bold">04/06/2026</p>
+                        <p class="text-lg text-slate-700 font-bold">11/06/2026</p>
                     </div>
                 </header>
 
@@ -142,10 +142,13 @@
                                     </div>
                                 </div>
                                 <div class="flex-1">
-                                    <h4 class="text-base font-bold text-slate-900 mb-3">Gestión de Destrabe Operativo (Vía Canal de Oficios)</h4>
+                                    <h4 class="text-base font-bold text-slate-900 mb-3">Diagnóstico y Destrabe de Trámites por CURP Histórica</h4>
                                     <div class="space-y-4">
                                         <p class="text-sm text-slate-700 leading-relaxed">
-                                            <strong class="text-slate-800">Sinergia con CONDUSEF para Casos IMSS e INFONAVIT:</strong> Con la finalidad de destrabar de raíz las casuísticas que mantienen dependencias operativas con INFONAVIT e IMSS, se consolidará y enviará un universo detallado de folios a CONDUSEF a través del canal de Oficios. Este mecanismo permitirá formalizar el requerimiento, agilizando la liberación de los casos afectados para su posterior procesamiento y cierre definitivo en el CRM.
+                                            <strong class="text-slate-800">Análisis Operativo en Plataforma:</strong> Se realizará una auditoría técnica y funcional de aquellos folios donde los trabajadores experimentan un bloqueo en la pantalla (se queda cargando) al iniciar modificaciones de datos o altas de expedientes desde la plataforma de servicios. Este comportamiento crítico se encuentra focalizado en cuentas que arrastran un estatus de CURP histórica.
+                                        </p>
+                                        <p class="text-sm text-slate-700 leading-relaxed">
+                                            <strong class="text-slate-800">Estrategia de Unificación o Separación de Cuentas:</strong> El objetivo prioritario de este análisis es diagnosticar con precisión si la casuística requiere la activación de un proceso de unificación o una separación de cuentas. Identificar de manera temprana la solución idónea permitirá direccionar estos casos a través de flujos de trabajo especializados alternos, destrabando de forma oportuna este universo de expedientes en el CRM.
                                         </p>
                                     </div>
                                 </div>
@@ -178,7 +181,7 @@
                 backgroundColor: '#ffffff'
             }).then(canvas => {
                 const link = document.createElement('a');
-                link.download = 'Reporte_Folios_CRM_Servicios_Sem23.png';
+                link.download = 'Reporte_Folios_CRM_Servicios_Sem24.png';
                 link.href = canvas.toDataURL('image/png', 1.0);
                 link.click();
 
